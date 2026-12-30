@@ -1,11 +1,18 @@
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud Cloud GPU for HostBill: Resell HiTechCloud Cloud GPU from HostBill, from order to cancellation"></p>
+
 # HiTechCloud Cloud GPU for HostBill
 
-[Tiếng Việt](README.vi.md)
+**English** · [Tiếng Việt](README.vi.md)
 
-HostBill Hosting module `hitechcloud_gpu` with a client area widget: resell HiTechCloud
-**Cloud GPU** services through the public User API of my.hitechcloud.vn. Needs the core plugin
-[hitechcloud-hostbill-core](https://github.com/hitechcloudvn/hitechcloud-hostbill-core) (credentials, HTTP client on the official PHP
-SDK, product import, cron sync).
+HostBill hosting module `hitechcloud_gpu` for resellers. It orders, renews, suspends and cancels HiTechCloud Cloud GPU services through the public User API, and gives the customer power and firewall controls on the HostBill service page.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-hostbill-gpu-en.pptx), [PDF](docs/presentation/hitechcloud-hostbill-gpu-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the module does: Automatic ordering; Power controls; Firewall rules; Renewal; Upgrades; Protected actions"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Customer pays → Module orders → Invoice settled → GPU delivered"></p>
 
 ## Function mapping
 

@@ -1,11 +1,18 @@
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud Cloud GPU cho HostBill: Bán lại Cloud GPU của HiTechCloud ngay trong HostBill, từ đặt đơn đến huỷ"></p>
+
 # HiTechCloud Cloud GPU cho HostBill
 
-[English](README.md)
+[English](README.md) · **Tiếng Việt**
 
-Module Hosting HostBill `hitechcloud_gpu` kèm widget trang khách: bán lại dịch vụ **Cloud GPU** của
-HiTechCloud qua User API công khai của my.hitechcloud.vn. Cần plugin lõi
-[hitechcloud-hostbill-core](https://github.com/hitechcloudvn/hitechcloud-hostbill-core) (thông tin đăng nhập, HTTP client dùng SDK PHP
-chính thức, nhập sản phẩm, đồng bộ cron).
+Module Hosting HostBill `hitechcloud_gpu` dành cho đại lý. Module đặt, gia hạn, tạm ngưng và huỷ dịch vụ Cloud GPU qua User API công khai, và cho khách tự bật tắt máy, thêm luật tường lửa ngay ở trang dịch vụ HostBill.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-hostbill-gpu-vi.pptx), [PDF](docs/presentation/hitechcloud-hostbill-gpu-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Module làm được gì: Đặt đơn tự động; Điều khiển nguồn; Luật tường lửa; Gia hạn; Nâng cấp; Thao tác được bảo vệ"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Khách trả tiền → Module đặt đơn → Trả hoá đơn → Giao GPU"></p>
 
 ## Ánh xạ hàm
 
