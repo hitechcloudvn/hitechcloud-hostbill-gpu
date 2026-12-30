@@ -71,3 +71,7 @@ then `core/includes/modules/Other/hitechcloud_reseller/vendor/bin/phpunit`.
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
